@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap");
+
+body {
+  font-family: "Hegarty", sans-serif;
+  color: #860053;
+  line-height: 1.5em;
+  padding: 0;
+  margin: 0;
+  background: #ffffff;
+}
+
+
+p {
+  line-height: 1.5em;
+}
+
+
+h1 {
+  font-size: 1.4em;
+  color: #570099;
+  font-weight: normal;
+  margin-left: 6em;
+}
+
+
+h2 {
+  font-size: 1.3em;
+  color: #ca00bc;
+  font-weight: normal;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 30px;
+  margin-left: 5em;
+}
+
+
+a {
+  color: #6d0064;
+  font-weight: normal;
+  text-decoration: none;
+  padding-right: 10px;
+  padding-left: 10px;
+  font-size: 1.5em;
+}
+
+
+nav {
+  font-family: "BBH Hegarty", sans-serif;
+  width: 100%;
+  height: 50%;
+  line-height: 70px;
+  background-color: rgb(255, 14, 191);
+  color: rgb(255, 2, 2);
+  padding-left: 10em;
+  margin: 0;
+}
+
+
+nav li {
+  display: inline-block;
+}
+
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+  color: rgb(0, 99, 186);
+}
+
+
+.texte {
+  margin-top: 2em;
+  width: 75%;
+  margin: auto;
+  background-color: #ecb8ff;
+  padding: 1em;
+  text-align: justify;
+}
+
+ 
+.strong {
+  color: rgb(78, 0, 126);
+  font-size: 1em;
+  text-align: center;
+}
+
+
+.date {
+  font-size: 1em;
+  font-weight: bold;
+  text-align: center;
+}
